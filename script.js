@@ -1,6 +1,10 @@
 function stringChop(str, size) {
   // your code here
 	let result=[];
+	if(str==null) {
+		console.log(result);
+		return;
+	}
 	 let i=0;
 	let j=size;
 
